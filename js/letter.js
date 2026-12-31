@@ -98,7 +98,7 @@
     });
     stage.setAttribute('role', 'button');
     stage.setAttribute('tabindex', '0');
-    stage.setAttribute('aria-label', 'Open the letter');
+    stage.setAttribute('aria-label', 'Buka surat');
   }
 
   if (document.readyState === 'loading') {
